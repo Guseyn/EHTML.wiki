@@ -27,6 +27,7 @@
 **Supported attributes**
 
 * data-text
+* data-value
 * data-src
 * data-headers
 * validation attributes
